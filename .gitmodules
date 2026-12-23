@@ -10,7 +10,7 @@
 	url = https://github.com/mcanzi/konstats
 [submodule "rafflesia"]
 	path = rafflesia
-	url = https://github.com/rafflesia-chess/rafflesia-r
+	url = https://github.com/mcanzi/rafflesia-r
 [submodule "silverback"]
 	path = silverback
 	url = https://github.com/mcanzi/silverback
